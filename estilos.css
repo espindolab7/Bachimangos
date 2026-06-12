@@ -1,0 +1,218 @@
+body {
+    font-family: 'Arial', sans-serif; /* Cambia la letra aquí */
+    margin: 0;
+    padding: 0;
+    background-color: #fff8e1; /* Color de fondo general */
+    color: #5a3e1b; /* Color de texto general */
+}
+
+/* --- ENCABEZADO --- */
+header {
+    background-color: #f9a825; /* Color amarillo/mango */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.logo img {
+    border-radius: 10px;
+}
+
+/* --- MENÚ DE NAVEGACIÓN --- */
+nav {
+    background-color: #f57f17;
+    padding: 10px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.menu li {
+    display: inline-block;
+    position: relative;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.menu li a:hover {
+    background-color: #e65100;
+    border-radius: 5px;
+}
+
+/* Submenú */
+.submenu {
+    position: absolute;
+    background-color: #ffb74d;
+    list-style: none;
+    padding: 0;
+    display: none;
+    min-width: 150px;
+}
+
+.menu li:hover .submenu {
+    display: block;
+}
+
+.submenu li a {
+    color: #5a3e1b;
+    padding: 10px;
+    display: block;
+}
+
+.submenu li a:hover {
+    background-color: #ff9800;
+}
+
+/* --- IMAGEN DE FONDO PRINCIPAL --- */
+.fondo-principal {
+    background-image: url('recursos/fondo_mango.jpg'); /* Pones tu imagen aquí */
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+.contenido-presentacion {
+    background-color: rgba(0,0,0,0.4);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* --- TABLA DE PRODUCTOS --- */
+.tabla-productos {
+    padding: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 2px solid #f57f17;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f9a825;
+    color: white;
+}
+
+/* --- GALERÍA DE CREADORES --- */
+.galeria-creadores {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.foto-creador {
+    text-align: center;
+    margin: 10px;
+}
+
+.foto-creador img {
+    border-radius: 50%;
+    border: 3px solid #f57f17;
+}
+
+/* --- LISTAS --- */
+ul, ol {
+    margin-left: 30px;
+    line-height: 1.8;
+}
+
+/* --- SECCIÓN DE ANIMACIÓN --- */
+.animacion-productos {
+    background-color: #fff3e0;
+    padding: 30px;
+    text-align: center;
+}
+
+#productos-animados {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.producto-animado {
+    background-color: #f9a825;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: transform 0.5s ease; /* Animación suave */
+    cursor: pointer;
+}
+
+/* --- CONTACTO --- */
+.contacto {
+    background-color: #ffecb3;
+    padding: 25px;
+    text-align: center;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    background-color: #e65100;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+/* Carrusel de Imágenes */
+.carrusel {
+    position: relative;
+    text-align: center;
+}
+
+.carrusel img {
+    width: 25%;
+    max-height: 250px;
+    border-radius: 8px;
+}
+
+
+.carrusel button {
+    position: absolute;
+    top: 50%;
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.carrusel button:nth-child(2) { left: 10px; }
+.carrusel button:nth-child(3) { right: 10px; }
+
+/* Pie de Página */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #66b2ff;
+    text-decoration: none;
+}
+

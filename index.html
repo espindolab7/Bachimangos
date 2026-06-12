@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ICONO DE LA PESTAÑA - AQUÍ PONES TU IMAGEN -->
+    <link rel="icon" href="recursos/icono_pestaña.png" type="image/png">
+    <title>Bachimangos 🥭</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="logo">
+            <!-- LOGO DEL PROYECTO - AQUÍ PONES TU IMAGEN -->
+            <img src="./imagenes/logo.png" alt="Logo Proyecto Mango" width="120">
+        </div>
+        <h1>Bachimangos COBAEM 🥭</h1>
+        <p>Plantel 03 - Morelos</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="capacitaciones.html">Capacitaciones</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- IMAGEN DE FONDO Y PRESENTACIÓN -->
+    <section class="fondo-principal">
+        <div class="contenido-presentacion">
+            <h2>El producto innovador del Plantel 03</h2>
+            <p>Aprovechamos los frutos de nuestros árboles de mango para crear productos únicos y deliciosos. Todo elaborado por estudiantes con dedicación y aprendizaje de nuestras capacitaciones.</p>
+
+             <section id="galeria" class="seccion">
+            <div class="carrusel">
+                <img src="./imagenes/logo.png" alt="imagen del carrucel" id="imagen-carrusel">
+            
+                <button onclick="anteriorImagen()">◀</button>
+                <button onclick="siguienteImagen()">▶</button>
+            </div>
+        </section>
+            
+            <!-- ESPACIO PARA VIDEO DEL PROYECTO -->
+            <div class="media-proyecto">
+                <h3>Conoce más sobre nuestro proceso</h3>
+                <video controls width="400">
+                    <source src="./imagenes/videomango.mp4" type="video/mp4">
+                    Tu navegador no soporta el video.
+                </video>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO -->
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <p><strong>Teléfono:</strong> 7351830255</p>
+        <p><strong>Correo:</strong> alu_232003188@cobachmorelos.edu.mx</p>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Bachimagos | Plantel 03 | Morelos </p>
+        <!-- OTRO LOGO SI LO REQUIERES -->
+        <img src="./imagenes/logo.png" alt="Logo Cobach" width="80">
+    </footer>
+
+    <!-- ENLACE A JAVASCRIPT -->
+    <script src="funciones.js"></script>
+</body>
+</html>
